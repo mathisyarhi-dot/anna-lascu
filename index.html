@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna Lascu — Pâtisserie créative & gâteaux sur-mesure · Fontenay-le-Fleury</title>
+<meta name="description" content="Anna Lascu, pâtisserie créative à Fontenay-le-Fleury (78). Gâteaux personnalisés sur-mesure : anniversaires, mariages, baptêmes, baby showers, number cakes, bento cakes, cupcakes, macarons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Marcellus&family=Mulish:wght@300;400;500;600;700;800&family=Petit+Formal+Script&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <b>Anna Lascu</b>
+      <small data-i18n="brand.tag">Pâtisserie créative</small>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="index.html" aria-current="page" data-i18n="nav.home">Accueil</a>
+      <a href="galerie.html" data-i18n="nav.gallery">Galerie</a>
+      <a href="commande.html" data-i18n="nav.order">Commander</a>
+      <a href="index.html#about" data-i18n="nav.about">À propos</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang">
+        <button class="lang-btn" aria-haspopup="true"><span data-lang-current>FR</span>
+          <svg viewBox="0 0 12 8" fill="none"><path d="M1 1.5 6 6.5l5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="lang-menu" data-lang-menu role="menu"></div>
+      </div>
+      <a href="commande.html" class="btn btn-primary" data-i18n="nav.cta">Commander un gâteau</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="index.html" data-i18n="nav.home">Accueil</a>
+  <a href="galerie.html" data-i18n="nav.gallery">Galerie</a>
+  <a href="commande.html" data-i18n="nav.order">Commander</a>
+  <a href="index.html#about" data-i18n="nav.about">À propos</a>
+  <a href="contact.html" data-i18n="nav.contact">Contact</a>
+  <div class="mm-langs" data-lang-menu-mobile></div>
+  <a href="commande.html" class="btn btn-primary" data-i18n="nav.cta">Commander un gâteau</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <span class="eyebrow" data-i18n="hero.eyebrow">Pâtisserie créative · Fontenay-le-Fleury</span>
+      <h1 class="display" data-i18n-html="hero.title">Des gâteaux<br>sur-mesure, faits<br><em>avec le cœur</em></h1>
+      <p class="lead" data-i18n="hero.lead">Anniversaires, baptêmes, mariages, baby showers… Chaque création est imaginée pour votre occasion, pétrie main et décorée avec tendresse.</p>
+      <div class="hero-actions">
+        <a href="commande.html" class="btn btn-primary btn-lg" data-i18n="hero.cta1">Composer mon gâteau</a>
+        <a href="galerie.html" class="btn btn-ghost btn-lg" data-i18n="hero.cta2">Voir les réalisations</a>
+      </div>
+    </div>
+    <div class="hero-media reveal">
+      <div class="hero-collage">
+        <div class="ph" style="--blue-h:252" data-ph="photo — number cake fleuri"></div>
+        <div class="ph" style="--blue-h:38" data-ph="photo — bento cake cœur"></div>
+        <div class="ph" style="--blue-h:268" data-ph="photo — wedding cake pastel"></div>
+        <div class="ph" style="--blue-h:300" data-ph="photo — macarons"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MARQUEE ===================== -->
+<div class="marquee-band" aria-hidden="true">
+  <div class="marquee-track">
+    <span data-i18n="marquee">Number cakes · Bento cakes · Gâteaux à thème · Cupcakes · Macarons · Wedding cakes · Baby shower · Baptême</span>
+    <span data-i18n="marquee">Number cakes · Bento cakes · Gâteaux à thème · Cupcakes · Macarons · Wedding cakes · Baby shower · Baptême</span>
+  </div>
+</div>
+
+<!-- ===================== CATEGORIES ===================== -->
+<section class="section" id="creations">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow" data-i18n="cats.eyebrow">Nos créations</span>
+      <h2 class="title" data-i18n="cats.title">Pour chaque occasion, une douceur</h2>
+      <p class="lead" data-i18n="cats.lead">Du gâteau d’anniversaire haut en couleur à la pièce de mariage élégante — explorez par envie.</p>
+    </div>
+    <div class="cats reveal" style="margin-top: 2.6rem;">
+      <a class="cat-card" href="galerie.html#anniv" data-catcard data-hue="252" data-ph="anniversaire">
+        <div class="ph"></div>
+        <div class="cat-label"><b data-i18n="cats.c1">Anniversaires</b><span data-i18n="cats.c1s">Enfants & adultes</span></div>
+      </a>
+      <a class="cat-card" href="galerie.html#mariage" data-catcard data-hue="268" data-ph="mariage">
+        <div class="ph"></div>
+        <div class="cat-label"><b data-i18n="cats.c2">Mariages</b><span data-i18n="cats.c2s">Wedding & engagement cakes</span></div>
+      </a>
+      <a class="cat-card" href="galerie.html#bapteme" data-catcard data-hue="232" data-ph="baptême & baby shower">
+        <div class="ph"></div>
+        <div class="cat-label"><b data-i18n="cats.c3">Baptêmes & baby showers</b><span data-i18n="cats.c3s">Douceur des grands jours</span></div>
+      </a>
+      <a class="cat-card" href="galerie.html#theme" data-catcard data-hue="200" data-ph="gâteau à thème">
+        <div class="ph"></div>
+        <div class="cat-label"><b data-i18n="cats.c4">Gâteaux à thème</b><span data-i18n="cats.c4s">Foot, dessins animés, pop-culture</span></div>
+      </a>
+    </div>
+    <div class="center reveal" style="margin-top: 2.2rem;">
+      <a href="galerie.html" class="link-arrow" data-i18n="cats.all">Voir toute la galerie</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURED ===================== -->
+<section class="section section--tight" style="background: var(--blue-mist);">
+  <div class="wrap">
+    <div class="sec-head reveal" style="display:flex; align-items:flex-end; justify-content:space-between; gap:1.5rem; max-width:none; flex-wrap:wrap;">
+      <div style="max-width:48ch;">
+        <span class="eyebrow" data-i18n="feat.eyebrow">Coups de cœur</span>
+        <h2 class="title" data-i18n="feat.title">Quelques créations récentes</h2>
+        <p class="lead" data-i18n="feat.lead">Un aperçu de l’atelier. Chaque gâteau est unique — le vôtre le sera aussi.</p>
+      </div>
+      <a href="galerie.html" class="link-arrow" data-i18n="cats.all">Voir toute la galerie</a>
+    </div>
+    <div class="featured-rail reveal" data-featured-rail style="margin-top: 2.2rem;"></div>
+  </div>
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section class="section" id="commande">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow" data-i18n="how.eyebrow">Commande sur-mesure</span>
+      <h2 class="title" data-i18n="how.title">Comment ça se passe ?</h2>
+      <p class="lead" data-i18n="how.lead">Une commande sur-mesure, simple et sereine, en quatre temps.</p>
+    </div>
+    <div class="steps reveal" style="margin-top: 3rem;">
+      <div class="step"><h4 data-i18n="how.s1t">On échange</h4><p data-i18n="how.s1p">Dites-moi l’occasion, la date, le nombre de parts et vos envies de thème et de saveurs.</p></div>
+      <div class="step"><h4 data-i18n="how.s2t">On imagine</h4><p data-i18n="how.s2p">Je vous propose un design, des parfums et un devis adaptés à votre projet.</p></div>
+      <div class="step"><h4 data-i18n="how.s3t">On réserve</h4><p data-i18n="how.s3p">On valide ensemble la création ; un acompte réserve votre date à l’atelier.</p></div>
+      <div class="step"><h4 data-i18n="how.s4t">Le grand jour</h4><p data-i18n="how.s4p">Vous récupérez votre gâteau frais à Fontenay-le-Fleury, prêt à émerveiller.</p></div>
+    </div>
+    <div class="center reveal" style="margin-top: 2.6rem;">
+      <a href="commande.html" class="btn btn-primary btn-lg" data-i18n="how.cta">Démarrer ma commande</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="section" id="about" style="background: var(--cream-2);">
+  <div class="wrap about-grid">
+    <div class="about-media reveal">
+      <div class="ph" style="--blue-h:252" data-ph="portrait — Anna dans son atelier"></div>
+      <div class="ph small" style="--blue-h:38" data-ph="photo — détail décor"></div>
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow" data-i18n="about.eyebrow">À propos</span>
+      <h2 class="title" data-i18n="about.title" style="margin-bottom:1.2rem;">Bonjour, moi c’est Anna</h2>
+      <p class="lead" style="margin-bottom:1.1rem; color:var(--text);" data-i18n="about.p1">Passionnée de pâtisserie depuis toujours, j’ai fait de la gourmandise mon métier. Dans mon atelier de Fontenay-le-Fleury, je crée des gâteaux personnalisés où le goût compte autant que le décor.</p>
+      <p class="lead" data-i18n="about.p2">Chaque commande est une rencontre : j’écoute votre histoire, votre thème, vos couleurs, et je les transforme en une pièce unique, généreuse et soignée jusqu’au moindre détail.</p>
+      <div class="about-sig" data-i18n="about.sig">Anna Lascu</div>
+      <div class="about-stats" style="display:flex; gap:2.4rem; margin-top:1.8rem; flex-wrap:wrap;">
+        <div><b style="font-family:var(--font-display); font-size:2.2rem; color:var(--blue-deep); display:block; line-height:1;">220+</b><span style="font-size:0.82rem; color:var(--muted); font-weight:600;" data-i18n="about.stat1">gâteaux créés</span></div>
+        <div><b style="font-family:var(--font-display); font-size:2.2rem; color:var(--blue-deep); display:block; line-height:1;">100%</b><span style="font-size:0.82rem; color:var(--muted); font-weight:600;" data-i18n="about.stat3">sur-mesure</span></div>
+        <div><b style="font-family:var(--font-display); font-size:2.2rem; color:var(--blue-deep); display:block; line-height:1;">7j/7</b><span style="font-size:0.82rem; color:var(--muted); font-weight:600;" data-i18n="hero.badge">Ouvert 7j/7 · 7h – 21h</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow" data-i18n="tmoni.eyebrow">Vos mots</span>
+      <h2 class="title" data-i18n="tmoni.title">Ils ont fêté avec un gâteau Anna Lascu</h2>
+    </div>
+    <div class="quotes reveal" style="margin-top: 2.6rem;">
+      <figure class="quote">
+        <div class="stars">★★★★★</div>
+        <p data-i18n="tmoni.q1">Un number cake magnifique pour les 7 ans de ma fille, et un goût à tomber. Tout le monde a adoré !</p>
+        <figcaption class="who"><span class="av">M</span><span><b>Marie L.</b><small data-i18n="tmoni.r1">Anniversaire enfant</small></span></figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="stars">★★★★★</div>
+        <p data-i18n="tmoni.q2">Anna a compris exactement ce qu’on voulait pour notre mariage. Élégant, délicat, et délicieux. Merci pour tout.</p>
+        <figcaption class="who"><span class="av">C</span><span><b>Camille & Théo</b><small data-i18n="tmoni.r2">Wedding cake</small></span></figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="stars">★★★★★</div>
+        <p data-i18n="tmoni.q3">Bento cake commandé à la dernière minute pour une surprise — réactive, adorable et un rendu parfait.</p>
+        <figcaption class="who"><span class="av">S</span><span><b>Sofia R.</b><small data-i18n="tmoni.r3">Bento cake</small></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA BAND ===================== -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="cta-band reveal" style="display:flex; align-items:center; justify-content:space-between; gap:2rem; flex-wrap:wrap;">
+      <div style="max-width:46ch;">
+        <h2 class="title" data-i18n="cta.title" style="margin-bottom:0.8rem;">Envie d’un gâteau qui vous ressemble ?</h2>
+        <p class="lead" data-i18n="cta.lead">Racontez-moi votre projet : je vous réponds rapidement avec une proposition gourmande.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.8rem; align-items:flex-start;">
+        <a href="commande.html" class="btn btn-accent btn-lg" data-i18n="cta.btn">Demander un devis</a>
+        <span style="font-size:0.85rem; color:oklch(0.9 0.02 var(--blue-h));"><span data-i18n="cta.or">ou écrivez-moi sur</span> <a href="https://www.instagram.com/cake.shop78" target="_blank" rel="noopener" style="color:var(--cream); text-decoration:underline; font-weight:700;">@cake.shop78</a></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><b>Anna Lascu</b><small data-i18n="brand.tag">Pâtisserie créative</small></a>
+        <p style="margin-top:1rem;" data-i18n="foot.tagline">Pâtisserie créative & gâteaux sur-mesure à Fontenay-le-Fleury (78).</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/cake.shop78" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=100076387167523" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l.5-3H14V4.5c0-.8.3-1.5 1.5-1.5H17V.2C16.7.1 15.6 0 14.5 0 12 0 10.5 1.5 10.5 4.2V6H8v3h2.5v9H14V9Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h5 data-i18n="foot.explore">Explorer</h5>
+        <a href="index.html" data-i18n="nav.home">Accueil</a>
+        <a href="galerie.html" data-i18n="nav.gallery">Galerie</a>
+        <a href="commande.html" data-i18n="nav.order">Commander</a>
+        <a href="index.html#about" data-i18n="nav.about">À propos</a>
+      </div>
+      <div>
+        <h5 data-i18n="foot.contact">Contact</h5>
+        <a href="https://maps.google.com/?q=9+square+François+Couperin+78330+Fontenay-le-Fleury" target="_blank" rel="noopener">9, square François Couperin<br>78330 Fontenay-le-Fleury</a>
+        <a href="tel:+33780730172">+33 7 80 73 01 72</a>
+        <a href="mailto:anna.lascu85@gmail.com">anna.lascu85@gmail.com</a>
+      </div>
+      <div>
+        <h5 data-i18n="foot.hours">Horaires</h5>
+        <p><span data-i18n="foot.everyday">Tous les jours</span><br><b style="color:var(--cream);">7:00 – 21:00</b></p>
+        <span class="badge-open" data-open-badge style="margin-top:0.8rem;"><span class="live"></span><span data-i18n="con.open_now">Ouvert maintenant</span></span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="foot.rights">© 2026 Anna Lascu — Pâtisserie créative. Tous droits réservés.</span>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/gallery-data.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
